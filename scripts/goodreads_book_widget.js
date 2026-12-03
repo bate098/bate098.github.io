@@ -1,4 +1,4 @@
-const booksRead = 77; // ← only change this number
+const booksRead = 96; // ← only change this number
 const goal = 75;
 const percent = Math.min(100, Math.round((booksRead / goal) * 100));
 

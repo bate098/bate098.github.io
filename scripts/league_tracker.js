@@ -1,4 +1,4 @@
-const startDate = '2025-12-23';
+const startDate = '2026-11-23';
 
 function getDaysSinceLeague(dateString) {
     const start = new Date(dateString + 'T00:00:00');
